@@ -96,6 +96,7 @@
     text-align: center;
     line-height: 1;
     font-family: 'EBGaramond';
+    filter: url(#distort);
 }
 
 #feed-title span:last-child,
