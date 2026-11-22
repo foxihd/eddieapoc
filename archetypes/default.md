@@ -5,7 +5,7 @@ title: '{{ replace .File.ContentBaseName "-" " " | title }}'
 camera:
 film:
 lens:
-dev:
+notes:
 series:
 tags:
     -
