@@ -6,11 +6,13 @@
 
 #page article > footer {
     line-height: 1.8;
-    font-size: var(--small);
+    font-size: var(--normalsize);
 }
 
 #page article > footer > span {
     margin-right: 1rem;
+    letter-spacing: 0.1em;
+    font-variant-caps: all-small-caps;
 }
 
 #tags a::before {

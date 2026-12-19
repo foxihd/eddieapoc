@@ -37,8 +37,9 @@
 }
 
 #feed h2 {
-	margin: 0;
-	font-size: var(--normalsize);
+    margin: 0 0 1ex;
+    line-height: 1;
+    font-size: var(--normalsize);
 }
 
 #feed > article a {
