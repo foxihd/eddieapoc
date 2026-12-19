@@ -104,6 +104,7 @@ body {
     margin: 0;
 }
 
+video,
 img {
     width: 100%;
     height: auto;
